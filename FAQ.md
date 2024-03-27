@@ -11,7 +11,7 @@ Ik heb gebruik gemaakt van de *details* tag in HTML. In deze tag heb ik de conte
 <img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/10b472af-63b0-43f7-9671-3ebeabf25393">
 
 ### CSS
-De CSS heb ik alleen gebruikt om alles zijn kleur te geven.
+De CSS heb ik alleen gebruikt om alles zijn kleur te geven, en de *icon* te animeren aan de hand van *transform: rotate*.
 
 <img width="400" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/88d8284f-a420-4db8-b6b1-d13557a130b2">
 
