@@ -12,6 +12,7 @@ Ik heb gebruik gemaakt van de *details* tag in HTML. In deze tag heb ik de conte
 
 ### CSS
 De CSS heb ik alleen gebruikt om alles zijn kleur te geven.
+
 <img width="400" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/88d8284f-a420-4db8-b6b1-d13557a130b2">
 
 
