@@ -6,8 +6,11 @@
 ## Code
 
 ### HTML
+Om een slider te maken heb je alleen maar een *checkbox* nodig met daar omheen een *label*.
+
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/479829a1-47dd-4205-94aa-da932b4fc12d">
 
 ### CSS
+Zodra je *HTML* opgezet is, kun je deze naar eigen wens gaan stylen. Het is hierbij belangrijk dat je een *::before* meegeeft aan de slider. Anders heb je een slider die je niet kan animeren.
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/8306b1e2-104c-4304-9dfa-8d4fce2b74bb">
 
