@@ -2,7 +2,8 @@
 
 Welkom in de Wiki van de deeltaak: "_the-web-is-for-everyone-progressive-enhancement_".
 
-In deze deeltaak ga ik aan de slag met 3 UI compontenten. Ik heb gekozen om de volgende componenten uit te werken:
+In deze deeltaak ga ik aan de slag met 3 UI compontenten. <br>
+Ik heb gekozen om de volgende componenten uit te werken:
 - FAQ
 - Switch
 - Rating
