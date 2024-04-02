@@ -18,7 +18,8 @@ De CSS heb ik alleen gebruikt om alles zijn kleur te geven, en de *icon* te anim
 <img width="400" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/88d8284f-a420-4db8-b6b1-d13557a130b2">
 
 ## Test
-Uit de test is gekomen dat de FAQ zijn functie nog behoud, ook al komt deze er iets anders uit te zien. Hier werken de Custom Properties niet, en blijft de border alleen om de titel heen staan.
+Uit de test is gekomen dat de FAQ zijn functie nog behoud, ook al komt deze er iets anders uit te zien. Hier werken de Custom Properties niet, waardoor er geen kleur is op de pagina. Ook blijft de border alleen om de titel heen staan zodra je het uitklapmenu hebt geopend. Verder vind ik dit geen probleem, de FAQ werkt nog prima en is te begrijpen voor iedereen.
+
 <img width="400" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/cbbdb4ef-22a7-4d7c-9c65-e6d07a5c7a21">
 
 
