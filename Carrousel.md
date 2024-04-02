@@ -6,7 +6,7 @@ Bij deze Carrousel zijn de kleuren per blockquote divers. Met de knoppen kun je 
 ## Code
 
 ### HTML
-<img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/92667cb0-9c5a-434c-be1a-c55c31bd4657)
+<img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/92667cb0-9c5a-434c-be1a-c55c31bd4657">
 
 ### CSS
 
