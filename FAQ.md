@@ -1,7 +1,6 @@
 ## Preview
-<img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/58470080-dc25-48f7-b0cc-2ab5f680e4fb">
-
-<img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/e46f1706-4eda-41e8-8cb7-8ed59e775121">
+<img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/510d3ff1-fc13-4c84-8d24-ad98e9d1ff97">
+<img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/5b8d3df4-0191-46b6-a159-45fab89462f8">
 
 ## Code
 
