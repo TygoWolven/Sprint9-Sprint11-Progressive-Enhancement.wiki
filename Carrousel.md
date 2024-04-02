@@ -1,1 +1,3 @@
-.
+
+![image](https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/4c1ce674-3dd1-47ec-8f68-7d337eea9a77)
+
