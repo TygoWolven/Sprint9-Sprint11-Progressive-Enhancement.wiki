@@ -15,7 +15,7 @@ Om een slider te maken heb je alleen maar een *checkbox* nodig met daar omheen e
 Zodra je *HTML* opgezet is, kun je deze naar eigen wens gaan stylen. Het is hierbij belangrijk dat je een *::before* meegeeft aan de slider. Anders heb je een slider die je niet kan animeren.
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/8306b1e2-104c-4304-9dfa-8d4fce2b74bb">
 
-## Test op Ipod
+## Test
 
 ![image](https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/c13b451d-5de9-4341-8b5b-5c8bac9ec714)
 
