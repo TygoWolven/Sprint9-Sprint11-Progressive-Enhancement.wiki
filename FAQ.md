@@ -14,6 +14,11 @@ De CSS heb ik alleen gebruikt om alles zijn kleur te geven, en de *icon* te anim
 
 <img width="400" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/88d8284f-a420-4db8-b6b1-d13557a130b2">
 
+## Test
+
+![image](https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/cbbdb4ef-22a7-4d7c-9c65-e6d07a5c7a21)
+
+
 
 
 
