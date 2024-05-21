@@ -1,5 +1,5 @@
-# FAQ
-## Preview
+## FAQ
+### Preview
 De FAQ, 3 uitklapmenu's die een leuke animatie en kleurverandering hebben.
 
 <img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/510d3ff1-fc13-4c84-8d24-ad98e9d1ff97">
