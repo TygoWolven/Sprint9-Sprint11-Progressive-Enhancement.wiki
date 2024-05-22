@@ -1,4 +1,4 @@
-In deze sprint moeten we minimaal 2 interacties pleasurable gaan maken. Uiteindelijk heb ik er 3 uitgewerkt die ik even kort zal toelichten.
+In deze sprint moeten we minimaal 2 interacties pleasurable gaan maken. Dit houdt in dat we de interactie leuker moeten maken voor de eindgebruikers. Uiteindelijk heb ik 3 interacties uitgewerkt die ik even kort zal toelichten.
 
 # Mobile Menu
 
