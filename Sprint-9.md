@@ -1,6 +1,4 @@
 # FAQ
-## Preview
-De FAQ, 3 uitklapmenu's die een leuke animatie en kleurverandering hebben.
 
 <img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/510d3ff1-fc13-4c84-8d24-ad98e9d1ff97">
 
@@ -25,8 +23,6 @@ Uit de test is gekomen dat de FAQ zijn functie nog behoud, ook al komt deze er i
 
 
 # Carrousel
-## Preview
-Bij deze Carrousel zijn de kleuren per blockquote divers. Met de knoppen kun je navigeren, of je kunt scrollen. 
 
 <img width="700" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/4c1ce674-3dd1-47ec-8f68-7d337eea9a77">
 
@@ -44,8 +40,6 @@ Uit de test kwam dat Custom Properties niet ondersteund worden op een device zoa
 
 
 # Switch Button
-## Preview
-Een leuke switch, die draait wanneer je deze aan of uit zet. 
 
 <img width="200" src="https://github.com/TygoWolven/Sprint9-Progressive-Enhancement/assets/144010858/ffbbad03-f896-4cbf-8821-f70418f75d33">
 
