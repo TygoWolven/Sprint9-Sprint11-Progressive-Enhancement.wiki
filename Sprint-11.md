@@ -1,3 +1,5 @@
+In deze sprint moeten we minimaal 2 interacties pleasurable gaan maken. Uiteindelijk heb ik er 3 uitgewerkt die ik even kort zal toelichten.
+
 # Mobile Menu
 
 https://github.com/TygoWolven/Sprint9-Sprint11-Progressive-Enhancement/assets/144010858/633908d7-1275-49e7-9609-3864fc3abd09
